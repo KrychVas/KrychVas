@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 226" width="920" height="226" role="img" aria-label="Learning track">
+  <defs>
+    <style>
+      .bg { fill: #0d1420; }
+      .border { fill: none; stroke: #22314a; stroke-width: 1.2; }
+      .accent { fill: #ff9a4d; }
+      .title { fill: #e8ecf6; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; }
+      .card { fill: #131d2e; stroke: #25344d; stroke-width: 1; rx: 8; }
+      .card-active { fill: #19191f; stroke: #ff9a4d; stroke-width: 1.2; rx: 8; }
+      .name { fill: #e8ecf6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 12.5px; font-weight: 600; }
+      .meta { fill: #8b97b3; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; }
+      .done { fill: #4ade80; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; }
+      .active { fill: #ff9a4d; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; animation: liveBlink 1.8s ease-in-out infinite; }
+      .bar-bg { fill: #263349; rx: 2; }
+      .bar-done { fill: #4ade80; rx: 2; }
+      .bar-active { fill: #ff9a4d; rx: 2; animation: prog 2.6s ease-in-out infinite; }
+      @keyframes liveBlink { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+      @keyframes prog { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect class="bg" width="920" height="226" rx="14" />
+  <rect class="border" x="0.6" y="0.6" width="918.8" height="224.8" rx="13.4" />
+
+  <rect class="accent" x="28" y="20" width="4" height="18" rx="2" />
+  <text class="title" x="42" y="34">LEARNING TRACK (2026–2027)</text>
+
+  
+  <rect class="card" x="28" y="54" width="204" height="74" />
+  <text class="name" x="42" y="76">JS/FE Pre-School</text>
+  <text class="meta" x="42" y="95">2026 Q1 · #14</text>
+  <rect class="bar-bg" x="42" y="106" width="176" height="4" />
+  <rect class="bar-done" x="42" y="106" width="176" height="4" />
+  <text class="done" x="218" y="122" text-anchor="end">DONE</text>
+
+  
+  <rect class="card" x="244" y="54" width="214" height="74" />
+  <text class="name" x="258" y="76">Summer Bootcamp</text>
+  <text class="meta" x="258" y="95">2026 Q2 · #10 · 1896</text>
+  <rect class="bar-bg" x="258" y="106" width="186" height="4" />
+  <rect class="bar-done" x="258" y="106" width="186" height="4" />
+  <text class="done" x="444" y="122" text-anchor="end">CERTIFIED</text>
+
+  
+  <rect class="card" x="470" y="54" width="216" height="74" />
+  <text class="name" x="484" y="76">Full-Stack JS</text>
+  <text class="meta" x="484" y="95">2026 Q3 · #90 · 98.4%</text>
+  <rect class="bar-bg" x="484" y="106" width="188" height="4" />
+  <rect class="bar-done" x="484" y="106" width="185" height="4" />
+  <text class="done" x="672" y="122" text-anchor="end">98.4%</text>
+
+  
+  <rect class="card-active" x="698" y="54" width="194" height="74" />
+  <text class="name" x="712" y="76">React AI Era</text>
+  <text class="meta" x="712" y="95">2026 Q4 · #189</text>
+  <rect class="bar-bg" x="712" y="106" width="166" height="4" />
+  <rect class="bar-active" x="712" y="106" width="46" height="4" />
+  <text class="active" x="878" y="122" text-anchor="end">IN PROGRESS</text>
+
+  
+  <rect class="card-active" x="28" y="140" width="864" height="66" />
+  <text class="name" x="44" y="164">Google — AI for Business 2.0</text>
+  <text class="meta" x="44" y="185">Module 2/5 · AI Overviews · AppSheet · Make / Zapier / n8n · Multi-agent Systems · TCO &amp; Scaling</text>
+  <text class="active" x="876" y="176" text-anchor="end">IN PROGRESS</text>
+</svg>
