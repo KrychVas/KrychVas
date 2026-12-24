@@ -93,7 +93,8 @@
     <rect class="pill" x="84" width="88" height="26" /><text class="pill-text" x="128" y="17" text-anchor="middle">WebStorm</text>
     <rect class="pill" x="180" width="68" height="26" /><text class="pill-text" x="214" y="17" text-anchor="middle">Figma</text>
     <rect class="pill" x="256" width="86" height="26" /><text class="pill-text" x="299" y="17" text-anchor="middle">Photoshop</text>
-    <rect class="pill" x="350" width="106" height="26" /><text class="pill-text" x="403" y="17" text-anchor="middle">GitHub Pages</text>
-    <rect class="pill" x="464" width="74" height="26" /><text class="pill-text" x="501" y="17" text-anchor="middle">Netlify</text>
+    <rect class="pill" x="350" width="90" height="26" /><text class="pill-text" x="395" y="17" text-anchor="middle">WordPress</text>
+    <rect class="pill" x="448" width="106" height="26" /><text class="pill-text" x="501" y="17" text-anchor="middle">GitHub Pages</text>
+    <rect class="pill" x="562" width="74" height="26" /><text class="pill-text" x="599" y="17" text-anchor="middle">Netlify</text>
   </g>
 </svg>
