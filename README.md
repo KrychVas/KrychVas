@@ -14,8 +14,14 @@
 
 <br/>
 
-<a href="https://app.rs.school/certificate/wddoc7tz">
+<a href="certificates/certificate-rsschool.pdf">
   <img src="assets/certificate.svg" alt="RS School Summer Bootcamp Certificate" />
+</a>
+
+<br/><br/>
+
+<a href="certificates/certificate-google.pdf">
+  <img src="assets/certificate-google.svg" alt="Google AI for Business 2.0 Certificate" />
 </a>
 
 <br/><br/>
@@ -36,9 +42,9 @@
 <br/>
 
 - **RS School — JS/FE Pre-School (2026 Q1)** — Position #14 (CV, Christmas Shop, Dashboard, algorithms & data structures)
-- **RS School — JS/FE Summer Bootcamp (2026 Q2)** — [Certificate](https://app.rs.school/certificate/wddoc7tz), Position #10, Score 1896 (CSS Meme Slider, Shelter, JS 30, Podcast Player, Not Fight Club, HTML Builder, Async Race)
+- **RS School — JS/FE Summer Bootcamp (2026 Q2)** — [Certificate](certificates/certificate-rsschool.pdf), Position #10, Score 1896 (CSS Meme Slider, Shelter, JS 30, Podcast Player, Not Fight Club, HTML Builder, Async Race)
 - **RS School — Full-Stack JavaScript (2026 Q3)** — 98.4%, Position #90, Score 2309.2 (Landing Page, Memory Game, Bug Hunting, TDD/Jest, Clean Code + Husky, TS Migration, Bulls and Cows, Country Search)
 - **RS School — React AI Era (2026 Q4 – 2027 Q1)** — In progress (Hooks, React Router, Redux/Zustand, TanStack Query, Next.js, Swagger UI team project; AI-assisted workflow with Vitest, Playwright, Oxlint, Oxfmt, MCP)
-- **Google — AI for Business 2.0** — In progress (Module 2/5 completed up to AI Overviews; personal AI productivity & AI agents, AI ContentOps, knowledge bases & 360° security, no-code automation with AppSheet, Make, Zapier, n8n, Antigravity multi-agent systems, TCO & API cost control, 60-day rollout roadmap)
+- **Google — AI for Business 2.0 (2026 Q4)** — [Certificate](certificates/certificate-google.pdf), Final test score 100%, completed 30.12.2026 (personal AI productivity & AI agents, AI ContentOps, knowledge bases & 360° security, no-code automation with AppSheet, Make, Zapier, n8n, Antigravity multi-agent systems, TCO & API cost control, 60-day rollout roadmap)
 
 </details>
